@@ -15,11 +15,13 @@ Building projects that combine software, machine learning, and my interests outs
 
 ## About Me
 
-I'm a Computer Science student at **Ithaca College** passionate about software engineering, machine learning, and building practical applications. I enjoy combining my interests in music and technology to solve problems and develop creative solutions.
+I'm a Computer Science student at **Ithaca College** passionate about software engineering, digital signal processing (DSP), and audio technology. I'm particularly interested in the intersection of software development and music, including **digital audio workstations (DAWs), audio plugins, sound processing, and music production software**.
 
-I'm currently looking for **entry-level software engineering and software development opportunities** where I can contribute to real-world projects, collaborate with other developers, and continue growing my technical skills.
+I enjoy building software that combines technical problem-solving with creative applications. Whether developing audio-focused projects, exploring DSP concepts, or working with languages like C++ and Python, I'm always looking to understand how things work and turn ideas into functional software.
 
-Outside of coding, I enjoy playing guitar, exploring music, and wrestling.
+I'm currently seeking **entry-level software engineering and software development opportunities**, particularly in audio software and music technology, where I can contribute to real-world products, collaborate with other developers, and continue growing as an engineer.
+
+Outside of coding, I enjoy playing guitar, exploring music production, and wrestling.
 
 ---
 
